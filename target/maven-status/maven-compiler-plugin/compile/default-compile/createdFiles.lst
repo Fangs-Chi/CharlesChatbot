@@ -1,0 +1,13 @@
+com\shanchi\charles\model\Message.class
+com\shanchi\charles\util\ChatLogger.class
+com\shanchi\charles\model\Gauri.class
+com\shanchi\charles\util\FileManager.class
+com\shanchi\charles\gui\ChatWindow.class
+com\shanchi\charles\memory\ConversationMemory.class
+com\shanchi\charles\model\Milind.class
+com\shanchi\charles\thread\TypingSimulator.class
+com\shanchi\charles\util\CreatorReader.class
+com\shanchi\charles\engine\ChatEngine.class
+com\shanchi\charles\model\Shanchipem.class
+com\shanchi\charles\annotation\CreatorInfo.class
+com\shanchi\charles\main\CharlesApp.class

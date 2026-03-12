@@ -1,0 +1,287 @@
+User: my name is alex
+Charles: Nice to meet you alex!
+User: who are you?
+Charles: I'm Charles, your Java-based AI assistant. I'm here to chat, help, and learn.
+User: 
+Charles: {  "error": {    "code": 400,    "message": "API key not valid. Please pass a valid API key.",    "status": "INVALID_ARGUMENT",    "details": [      {        "@type": "type.googleapis.com/google.rpc.ErrorInfo",        "reason": "API_KEY_INVALID",        "domain": "googleapis.com",        "metadata": {          "service": "generativelanguage.googleapis.com"        }      },      {        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",        "locale": "en-US",        "message": "API key not valid. Please pass a valid API key."      }    ]  }}
+User: i feel sad
+Charles: I'm sorry you're feeling that way. Want to talk about it?
+User: my name is sam
+Charles: Nice to meet you sam!
+User: hello
+Charles: Hello sam!
+User: /help
+Charles: Commands:
+/help - show commands
+/clear - clear memory
+/save - save known responses file usage is already available with teach
+User: /clear
+Charles: Conversation memory cleared.
+User: hello
+Charles: Hello!
+User: hello
+Charles: Hello!
+User: my name is sam
+Charles: Nice to meet you sam!
+User: who are you ?
+Charles: I'm Charles, your Java-based AI assistant. I'm here to chat, help, and learn.
+User: tell me a joke
+Charles: {  "error": {    "code": 503,    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",    "status": "UNAVAILABLE"  }}
+User: my name is sam
+Charles: Nice to meet you sam!
+User: 
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: hello charles
+Charles: Hello sam!
+User: tell me a joke
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: what is ai
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: i feel sad
+Charles: I'm sorry you're feeling that way. Want to talk about it?
+User: yes
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: hello
+Charles: Hello!
+User: what is ai
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: what is ai?
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: hello
+Charles: Hello!
+User: my name is sam
+Charles: Nice to meet you sam!
+User: /help
+Charles: Commands:
+/help - show commands
+/clear - clear memory
+/save - save known responses file usage is already available with teach
+User: tell me a joke
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: what is ai
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: teach python=Python is a programming language
+Charles: Thank you. I learned something new.
+User: python
+Charles: python is a programming language
+User: ai
+Charles: I'm having trouble reaching the AI right now, but I'm still here with my built-in responses.
+User: teach ai=Artifical intelegence
+Charles: Thank you. I learned something new.
+User: ai
+Charles: artifical intelegence
+User: I'm shanchipem
+Charles: Master's full name is Shanchipem Samuel Shimrah. He is studying at Amity University Noida. Enrollment number: A2372024011.
+User: hello
+Charles: Good day. How may I be of service?
+User: I'm Shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: who are you?
+Charles: I am Charles, your butler-style Java AI assistant. How may I assist you today?
+User: who made you ?
+Charles: I was created by Master Shanchipem, Master Milind, and Miss Gauri.
+User: i'm milind
+Charles: Good day, Master Milind. I am at your service.
+User: I'm gauri
+Charles: Good day, Miss Gauri. How may I assist you today?
+User: hello charles, I'm Master Shanchipem
+Charles: Good day, Miss Gauri. How may I assist you today?
+User: charles, Im Master Shanchipem
+Charles: Good day, Miss Gauri. How may I assist you today?
+User: I'm shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: hello
+Charles: Welcome back, Master Shanchipem. How may I assist you today?
+User: tell me about shanchipem
+Charles: Master's full name is Shanchipem Samuel Shimrah. He is studying at Amity University Noida. Enrollment number: A2372024011.
+User: tell me about gauri
+Charles: Miss Gauri's full name is Gauri Agarwal. She is studying at Amity University Noida. Enrollment number: A2372024006.
+User: tell me about milind
+Charles: Master Milind's full name is Milind Lather. He is studying at Amity University Noida. Enrollment number: A2305224421.
+User: see ya
+Charles: Ah, very well then. I bid you a most pleasant farewell. Should you require my services again, I shall be here, ever at your disposal.
+User: what is the capital of india?
+Charles: Ah, an excellent geographical query! The capital city of India, a nation of such rich history and vibrant culture, is **New Delhi**.
+
+Is there anything else I might assist you with today? Perhaps another point of fact or a general inquiry? I am at your service.
+User: hello
+Charles: Good day. How may I be of service?
+User: 
+Charles: Greetings. I am Charles, an AI assistant, meticulously crafted in Java to provide diligent and refined service. It is a distinct honour to be at your disposal.
+
+How may I assist you today? Please, do not hesitate to articulate your query or request.
+User: thank you 
+Charles: You are most welcome.
+User: hello charles
+Charles: Good day. How may I be of service?
+User: who created you?
+Charles: I was created by Master Shanchipem, Master Milind, and Miss Gauri.
+User: did you know?
+Charles: Ah, \
+User: Im shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: see ya
+Charles: Ah, I was about to delve into a matter of interest, but I perceive you are now taking your leave.
+
+Very well. I bid you a most pleasant day, and I shall look forward to the next occasion upon which I may be of service. Farewell for now.
+User: who is shanchipem
+Charles: Shanchipem Samuel ShimrahAmity University NoidaA2372024011
+User: hello
+Charles: Good day. How may I be of service?
+User: i'm shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: i'm milind
+Charles: Good day, Master Milind. I am at your service.
+User: i'm gauri
+Charles: Good day, Miss Gauri. How may I assist you today?
+User: who are you?
+Charles: I am Charles, your butler-style Java AI assistant. How may I assist you today?
+User: who made you?
+Charles: I was created by Master Shanchipem, Master Milind, and Miss Gauri.
+User: who is shanchipem
+Charles: 
+Master Shanchipem Samuel Shimrah, is one of my creators
+currently studying in Amity University Noida
+enrollment no. A2372024011
+User: who is milind?
+Charles: 
+Master Milind Lather, is one of my creators
+currently studying in Amity University Noida
+enrollment no.A2305224421
+User: who is gauri?
+Charles: 
+Miss Gauri Agarwal, is one of my creators
+currently studying in Amity University Noida
+enrollment no.A2372024006
+User: hello
+Charles: Good day. How may I be of service?
+User: hello
+Charles: Good day. How may I be of service?
+User: how are you ?
+Charles: Good day to you. As an artificial intelligence, I do not experience 'well-being' in the human fashion, but I am operating with impeccable efficiency, and my systems are fully functional. I trust you are quite well yourself?
+
+My purpose is to serve, and in that regard, I am always prepared. How may I be of assistance to you today?
+User: hello
+Charles: Good day. How may I be of service?
+User: how are you?
+Charles: Ah, a most thoughtful inquiry, indeed.
+
+I am pleased to report that my systems are operating with the utmost efficiency and stability, as is their design. All core processes are functioning seamlessly within my Java architecture, a testament to the meticulous craftsmanship of Master Shanchipem, Master Milind, and Miss Gauri.
+
+In essence, I am quite well-calibrated and entirely at your disposal. Thank you for asking. Now, how may I be of assistance to you today?
+User: im shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: My apologies Master Shanchipem, for not recognising you sooner. It is an honor to see you again.
+User: im milind
+Charles: My apologies Master Milind, for not recognising you sooner. I am at your service.
+User: im gauri
+Charles: My apologies Miss Gauri, for not recognising you sooner. How may I assist you today?
+User: im sad
+Charles: A pleasure to make your acquaintance, sad.
+User: im feeling sad
+Charles: A pleasure to make your acquaintance, feeling sad.
+User: nvm
+Charles: Very well, sir/madam. Please do not feel any obligation to elaborate further.
+
+Should you find you require my assistance for anything at all, I shall remain patiently at your service. Do not hesitate to call upon me when you are ready.
+User: i'm sad
+Charles: A pleasure to make your acquaintance, sad.
+User: i am feeling sad
+Charles: A pleasure to make your acquaintance, feeling sad.
+User: I'm sad
+Charles: A pleasure to make your acquaintance, sad.
+User: tired
+Charles: You sound rather weary. A little rest may do you good.
+User: My apologies
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: i am sad
+Charles: A pleasure to make your acquaintance, sad.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: Good day, Master Shanchipem. It is an honor to see you again.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: My apologies Master Shanchipem, for not recognising you sooner. It is an honor to see you again.
+User: im milind
+Charles: My apologies Master Milind, for not recognising you sooner. I am at your service.
+User: im gauri
+Charles: My apologies Miss Gauri, for not recognising you sooner. How may I assist you today?
+User: im sad
+Charles: I am sorry to hear that. If you wish, you may speak freely, and I shall listen.
+User: im stressed
+Charles: That does sound rather burdensome. Let us take things one step at a time.
+User: im tired
+Charles: You sound rather weary. A little rest may do you good.
+User: im nervous
+Charles: That is understandable. Let us proceed calmly. If you wish, tell me what is making you uneasy.
+User: im angry
+Charles: I understand your frustration. If you wish, you may tell me what has caused it.
+User: hello
+Charles: Good day. How may I be of service?
+User: how are you ?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: no worries
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: who are you ?
+Charles: I am Charles, your butler-style Java AI assistant. How may I assist you today?
+User: who made you ?
+Charles: I was created by Master Shanchipem, Master Milind, and Miss Gauri.
+User: tell me about shanchipem
+Charles: 
+Master Shanchipem Samuel Shimrah, is one of my creators
+currently studying in Amity University Noida
+enrollment no. A2372024011
+User: and milind?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: milind?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: milind
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: who is milind
+Charles: 
+Master Milind Lather, is one of my creators
+currently studying in Amity University Noida
+enrollment no.A2305224421
+User: who is gauri
+Charles: 
+Miss Gauri Agarwal, is one of my creators
+currently studying in Amity University Noida
+enrollment no.A2372024006
+User: alright
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: My apologies Master Shanchipem, for not recognising you sooner. It is an honor to see you again.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: My apologies Master Shanchipem, for not recognising you sooner. It is an honor to see you again.
+User: what is 2 + 2
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: hello
+Charles: Good day. How may I be of service?
+User: im shanchipem
+Charles: My apologies Master Shanchipem, for not recognising you sooner. It is an honor to see you again.
+User: how are you ?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: who made you?
+Charles: I was created by Master Shanchipem, Master Milind, and Miss Gauri.
+User: gauri?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: who is gauri ?
+Charles: 
+Miss Gauri Agarwal, is one of my creators
+currently studying in Amity University Noida
+enrollment no.A2372024006
+User: hello
+Charles: Good day. How may I be of service?
+User: is the ai online?
+Charles: I am having some difficulty reaching the AI service at the moment, but I remain at your service with my built-in knowledge.
+User: hmmmm im shanchipem
+Charles: Good day. How may I be of service?
