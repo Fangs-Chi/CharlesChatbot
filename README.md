@@ -10,8 +10,8 @@ Features:
 - Typing animation
 
 Developed by:
-Shanchipem Samuel Shimrah
-Milind Lather
-Gauri Agarwal
+Shanchipem Samuel Shimrah, 
+Milind Lather, 
+Gauri Agarwal, 
 
 Amity University Noida
